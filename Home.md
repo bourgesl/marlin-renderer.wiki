@@ -5,7 +5,8 @@ How to use
 - add the jar to your bootclasspath (append)
 - set the system property 'sun.java2d.renderer'
 
-`java -Xbootclasspath/a:[path]/marlin-X.Y.jar -Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...`
+`java -Xbootclasspath/a:[path]/marlin-X.Y.jar`
+`-Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...`
 
 3. Launch your java application and you should see following logs (System.out or in log files):
 `INFO: sun.java2d.renderer = org.marlin.pisces.PiscesRenderingEngine`
@@ -26,7 +27,10 @@ Here are the Marlin tuning options using following system properties:
 FYI, the typical size per RenderingContext is 512K (pixelsize=2048) and 1Mb for pixelsize=4096 ...
 
 For example to use CLQ mode (web server) optimized for large image rendering:
-`java -Xbootclasspath/a:[path]/marlin-0.3.jar -Dsun.java2d.renderer.useThreadLocal=false -Dsun.java2d.renderer.pixelsize=8192 -Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...`
+`java -Xbootclasspath/a:[path]/marlin-0.3.jar`
+`-Dsun.java2d.renderer.useThreadLocal=false`
+`-Dsun.java2d.renderer.pixelsize=8192`
+`-Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...`
 
 
 How to build
@@ -36,7 +40,9 @@ Marlin uses maven 2 and has no dependencies.
 
 To build from sources, please type following commands:
 `git clone https://github.com/bourgesl/marlin-renderer.git`
+
 `cd marlin-renderer`
+
 `mvn clean package`
 
 Jar files are then available in marlin-renderer/target !
