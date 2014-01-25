@@ -6,7 +6,7 @@ How to use
 `java -Xbootclasspath/a:[path]/marlin-X.Y.jar`
 `-Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...`
 
-3. Launch your java application and you should see following logs (System.out or in log files):
+Finally run your java application and you should see following logs (System.out or in log files):
 
 `INFO: sun.java2d.renderer = org.marlin.pisces.PiscesRenderingEngine`
 `INFO: PiscesRenderingEngine: sun.java2d.renderer.useThreadLocal = ...`
