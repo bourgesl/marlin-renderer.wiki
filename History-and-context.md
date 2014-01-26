@@ -11,7 +11,7 @@ There are other rasterizers, such as the XRender one, which relies on native and
 
 ### Marlin renderer history
 
-Laurent Bourges started looking into Pisces performance [around March 2013](http://blog.gmane.org/gmane.comp.java.openjdk.graphics-rasterizer.devel/month=20130301) and soon after provided a first patch to [improve its performance](http://mail.openjdk.java.net/pipermail/core-libs-dev/2013-April/015722.html).
+Laurent Bourges started looking into Pisces performance [around March 2013](http://blog.gmane.org/gmane.comp.java.openjdk.graphics-rasterizer.devel/month=20130301) and soon after provided a first patch to [improve its performance](http://mail.openjdk.java.net/pipermail/2d-dev/2013-June/003475.html).
 
 The patches evolved over time, and Andrea Aime started provided some [benchmarking tools](https://github.com/bourgesl/mapbench) geared towards improving both performance and scalability in the context of web map rendering.
 
