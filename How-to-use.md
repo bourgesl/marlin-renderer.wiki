@@ -1,3 +1,9 @@
+Supported Java versions
+=======================
+
+Marlin has been used so far on Oracle JDK 7, OpenJDK7, and OpenJDK 8, on Windows and Linux. It is known not to work on JDK 6.
+If you test it on other platforms (e.g. OSX) or other JDK vendors let us if/know how it works.
+
 How to use (basic)
 ==================
 1. Download a marlin release: marlin-X.Y.jar (RenderingEngine only)
