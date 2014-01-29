@@ -1,8 +1,8 @@
 Supported Java versions
 =======================
 
-Marlin has been used so far on Oracle JDK 7, OpenJDK7, and OpenJDK 8, on Windows and Linux. It is known not to work on JDK 6.
-If you test it on other platforms (e.g. OSX) or other JDK vendors let us if/know how it works.
+Marlin has been tested so far on Oracle JDK 7 & 8, OpenJDK 7 & 8 on Windows 8.1 (32b / 64b jvm), Linux 64b and macOS X 10.9 (64b). It does not to work on JDK 6 (end of life).
+If you test it on other platforms (e.g. ppc, 32b OS) or other JDK vendors let us if/know how it works.
 
 How to use (basic)
 ==================
