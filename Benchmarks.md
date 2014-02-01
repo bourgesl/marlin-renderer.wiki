@@ -16,3 +16,22 @@ score big:
 <tr><td>2</td><td>40</td><td>372,77%</td><td>371,30%</td><td>1980,47%</td><td>372,06%</td><td>390,73%</td><td>348,08%</td><td>463,78%</td></tr>
 <tr><td>4</td><td>80</td><td>391,64%</td><td>391,56%</td><td>1093,80%</td><td>392,10%</td><td>405,49%</td><td>379,69%</td><td>408,51%</td></tr>
 </table>
+
+JDK 8 Ductus vs Marlin 0.3 (CLQ):
+=====================================
+
+score small:
+<table>
+<tr><th>threads</th><th>ops</th><th>Tavg</th><th>Tmed</th><th>stdDev</th><th>rms</th><th>Med+Stddev</th><th>min</th><th>max</th></tr>
+<tr><td>1</td><td>20</td><td>96,28%</td><td>95,91%</td><td>373,40%</td><td>96,77%</td><td>99,21%</td><td>93,94%</td><td>168,33%</td></tr>
+<tr><td>2</td><td>40</td><td>134,03%</td><td>133,29%</td><td>849,22%</td><td>134,87%</td><td>148,01%</td><td>118,85%</td><td>304,92%</td></tr>
+<tr><td>4</td><td>80</td><td>186,95%</td><td>187,17%</td><td>203,95%</td><td>187,89%</td><td>189,31%</td><td>119,99%</td><td>204,58%</td></tr>
+</table>
+
+score big:
+<table>
+<tr><th>threads</th><th>ops</th><th>Tavg</th><th>Tmed</th><th>stdDev</th><th>rms</th><th>Med+Stddev</th><th>min</th><th>max</th></tr>
+<tr><td>1</td><td>20</td><td>128,67%</td><td>128,96%</td><td>477,55%</td><td>128,97%</td><td>129,25%</td><td>128,56%</td><td>122,42%</td></tr>
+<tr><td>2</td><td>40</td><td>164,76%</td><td>164,02%</td><td>688,18%</td><td>164,22%</td><td>170,35%</td><td>171,94%</td><td>193,23%</td></tr>
+<tr><td>4</td><td>80</td><td>386,80%</td><td>386,87%</td><td>1702,14%</td><td>388,32%</td><td>412,97%</td><td>335,93%</td><td>420,85%</td></tr>
+</table>
