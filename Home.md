@@ -1,6 +1,12 @@
-Look at the wiki pages:
+Benchmarks:
+===========
 
-[Latest MapBench results (ductus vs pisces vs marlin 0.3)](http://htmlpreview.github.io/?https://github.com/bourgesl/mapbench/blob/master/results/report/compare/compareResults.htm#table4)
+[Latest MapBench results: JDK 8 ductus vs OpenJDK 8 Pisces vs OpenJDK 8 Marlin 0.3](http://htmlpreview.github.io/?https://github.com/bourgesl/mapbench/blob/master/results/report/compare/compareResults.htm)
+
+[MapBench results for Marlin 0.3 options (CLQ, TL, Tile)](http://htmlpreview.github.io/?https://github.com/bourgesl/mapbench/blob/master/results/report/marlinOptions/compareMarlinOptions.htm)
+
+Look at the wiki pages:
+=======================
 
 [Marlin-rasterizer history and context](./History-and-context)
 
@@ -9,4 +15,3 @@ Look at the wiki pages:
 [Tuning options](./Tuning-options)
 
 [How to build](./How-to-build)
-
