@@ -17,6 +17,9 @@ score big:
 <tr><td>4</td><td>80</td><td>391,64%</td><td>391,56%</td><td>1093,80%</td><td>392,10%</td><td>405,49%</td><td>379,69%</td><td>408,51%</td></tr>
 </table>
 
+<img src="https://raw.github.com/bourgesl/mapbench/master/results/report/compare/compareResults_htm_475d5760.jpg"/>
+
+
 JDK 8 Ductus vs Marlin 0.3 (CLQ):
 =====================================
 
@@ -35,3 +38,5 @@ score big:
 <tr><td>2</td><td>40</td><td>164,76%</td><td>164,02%</td><td>688,18%</td><td>164,22%</td><td>170,35%</td><td>171,94%</td><td>193,23%</td></tr>
 <tr><td>4</td><td>80</td><td>386,80%</td><td>386,87%</td><td>1702,14%</td><td>388,32%</td><td>412,97%</td><td>335,93%</td><td>420,85%</td></tr>
 </table>
+
+<img src="https://raw.github.com/bourgesl/mapbench/master/results/report/compare/compareResults_htm_124f6e78.jpg"/>
