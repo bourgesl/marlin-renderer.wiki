@@ -2,6 +2,7 @@
 
 Marlin-renderer in the news:
 * [GeoServer gains speed and scalability with Marlin-renderer](http://www.geo-solutions.it/blog/developerss-corner-achieving-extreme-geoserver-scalability-with-the-new-marlin-vector-rasterizer/)
+
 Look at the wiki pages:
 =======================
 
