@@ -6,6 +6,8 @@ Marlin-renderer in the news:
 Look at the wiki pages:
 =======================
 
+[Supporting us](./Supporting-us)
+
 [Benchmarks](./Benchmarks)
 
 [Marlin-rasterizer history and context](./History-and-context)
