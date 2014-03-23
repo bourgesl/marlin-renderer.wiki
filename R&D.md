@@ -18,6 +18,15 @@ TODO:
 * convert then the pixel coverage (int) to an alpha value (byte) [0..1] ie [0.255] using the maximal precision ie 1/256 uncertainty
 
 
+## Pixel coverage accuracy:
+Several solutions have been implemented in GPU to compute more accurately the pixel coverage of a primitive (line):
+* Edge distance:
+http://freespace.virgin.net/hugo.elias/graphics/x_wuline.htm
+* Coverage mask:
+
+...
+
+
 References
 ----------
 
