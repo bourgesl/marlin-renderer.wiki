@@ -21,8 +21,13 @@ TODO:
 ## Pixel coverage accuracy:
 Several solutions have been implemented in GPU to compute more accurately the pixel coverage of a primitive (line):
 * Edge distance function:
-see [2] or Wu line algo:
+
+See [2] for proper line rendering using 4 distance functions and filtering 
+
+See also Wu line algorithm: 
+http://en.wikipedia.org/wiki/Xiaolin_Wu's_line_algorithm
 http://freespace.virgin.net/hugo.elias/graphics/x_wuline.htm
+
 * Coverage mask:
 
 ...
@@ -41,4 +46,5 @@ References
 ----------
 
 [1] **Study of Supersampling Methods for Computer Graphics Hardware Antialiasing** _Goss, Michael E.; Wu, Kevin_ 12/05/2000 http://www.hpl.hp.com/techreports/1999/HPL-1999-121R1.html
+
 [2] **Prefiltered Antialiased Lines Using Half-Plane Distance Functions**  _McNamara, Robert ; McCormack, Joel ; Jouppi, Norman P._ 1998 http://www.hpl.hp.com/techreports/Compaq-DEC/WRL-98-2.html
