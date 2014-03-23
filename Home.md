@@ -6,14 +6,16 @@ Marlin-renderer in the news:
 Look at the wiki pages:
 =======================
 
-[Supporting us](./Supporting-us)
+[Marlin-rasterizer history and context](./History-and-context)
+
+[R&D](./R&D)
 
 [Benchmarks](./Benchmarks)
-
-[Marlin-rasterizer history and context](./History-and-context)
 
 [How to use](./How-to-use)
 
 [Tuning options](./Tuning-options)
 
 [How to build](./How-to-build)
+
+[Supporting us](./Supporting-us)
