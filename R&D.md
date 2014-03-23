@@ -3,6 +3,46 @@ This page gathers R&D ideas to improve both performance and quality:
 Performance
 -----------
 
+## Improve Edge list
+Marlin stores each edges using 2 float (edge slope and X position) and 3 integer values (next edge index, Y max, orientation +/- 1). It represents 5 x 4 ie 20 bytes.
+
+Marlin uses 2 arrays: int[] and float[] wasting 2 values per edges (index alignment).
+Marlin Unsafe uses a single off-heap buffer storing edges (like c-struct) into a single byte array.
+
+TODO:
+* Try storing orientation (single bit) into Ymax integer using bit mask / shift operations => 16 bytes only per edge !
+* Edges are left unsorted but active edge list is sorted at each scanline pass. Having an edge ID (int) that simply increments following the polygon edge iteration could help keeping edge continuity and certainly may help sorting / adding / removing edges in the active edge list.
+
+## Improve Bucket and Bucket counts
+These arrays store respectively the first edge index and edge count per subpixel Y value. The edge count uses a bit mask to store both new edge count and a removed flag indicating that at least one edge must be removed.
+
+It helps a lot finding which edges to add (simply iterate edges using the first edge index and the next edge index in every edge) or remove edges.
+
+To remove edges, it is not optimal as it needs to traverse all active edges (always small) as the removal count is not known.
+
+TODO:
+* using bit masks (to be defined maybe only 4 bits), it can be possible to replace the removed flag stored in the bucketCount array by a removed edge count. However, it may reduce the possible number of edge addition / removal (int overflow) !
+* optimize active edge removal in the scanline processing
+
+## Active edge list (AEL) sorting
+Marlin uses two sort algorithms depending on the AEL size:
+- heap sort (crossing array)
+- binary search then insertion sort
+
+These are not optimal but it is quite complex to sort active edge list (edge pointers and X crossing arrays) according to their current X crossing and orientation.
+In fact, only newly added edges need deeply sort as these are totally unsorted whereas "old" edges in AEL are almost sorted (few inversions may be possible) ...
+
+TODO:
+* restore sort on orientation as it was done in pisces (bit mask)
+* use bubble sort or quick sort to optimize sort of newly added edges
+* skip sort whenever possible ! however, as polygons can have self intersections and even/odd filling rules can happen, it is quite dangerous to avoid sorting AEL at each scanline processing...
+
+## Scanline processing
+
+Try using DDA as former pisces implementation instead of floating point operations to update X crossing for each edge and each scanline.
+See https://code.google.com/p/pisces-graphics/ 
+
+
 Quality
 -------
 
@@ -35,7 +75,7 @@ http://freespace.virgin.net/hugo.elias/graphics/x_wuline.htm
 
 * Coverage mask:
 
-The pixel coverage can be computed from the edge slope and pixel distance: see [3] 
+The pixel coverage can be computed from the edge slope and pixel distance: see [3] and [4] 
 ...
 
 ## Adaptive resampling:
@@ -56,3 +96,5 @@ References
 [2] **Prefiltered Antialiased Lines Using Half-Plane Distance Functions**  _McNamara, Robert ; McCormack, Joel ; Jouppi, Norman P._ 1998 http://www.hpl.hp.com/techreports/Compaq-DEC/WRL-98-2.html
 
 [3] **Efficient Coverage Mask Generation for Antialiasing using Linear Edge Functions** _M.D. Walker, J.P. Ewins, M White, P.F. Lister_   http://www.researchgate.net/profile/martin_white6/publication/228573021_efficient_coverage_mask_generation_for_antialiasing_using_linear_edge_functions%2ffile%2f72e7e526ccbe92a4f2.pdf
+
+[4] **A New Simple and Efficient Antialiasing with Subpixel Masks** _Andreas Schilling_ 1991 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.59.3971&rep=rep1&type=pdf
