@@ -12,6 +12,7 @@ Marlin Unsafe uses a single off-heap buffer storing edges (like c-struct) into a
 TODO:
 * Try storing orientation (single bit) into Ymax integer using bit mask / shift operations => 16 bytes only per edge !
 * Edges are left unsorted but active edge list is sorted at each scanline pass. Having an edge ID (int) that simply increments following the polygon edge iteration could help keeping edge continuity and certainly may help sorting / adding / removing edges in the active edge list.
+
 STATUS: *IN PROGRESS*
 
 ## Improve Bucket and Bucket counts
@@ -55,11 +56,16 @@ Pisces / marlin (march 2013) only counts subpixels to compute the pixel coverage
 To improve visual quality better resampling, filters can be implemented (tent or gaussian filters).
 
 TODO:
+* modify PiscesCache to store byte[] alpha values ie convert coverage to alpha earlier to avoid storing coverages as int[] (large arrays)
+* allow infinite precision ie more than 16x16 subpixels ie adjust alpha map and normalization depending on the number of subpixels: 8x8 ~ 64 levels vs 256x256 ~ 65536 levels but only 256 possible alpha values; 8x8 ~ multiply by 4 vs 256x256 ~ divide by 256 => use appropriate bit shifts
+
+STATUS: *IN PROGRESS*
+
+TODO:
 * precompute filter weights according to the subpixel grid (2x2 up to 16x16) but also their integration onto the subpixel grid for performance reasons to improve scaline processing (sp_x, sp_y)
 * instead of counting covered subpixels during scanline processing, use filter weights per covered subpixels (use integer weights by scaling up by a scaling factor) before summation and store weighted coverage into alpha line (as usual). Warning: for each edge only 1 subpixel corresponds to the edge intersection; the pixel coverage corresponds to all subpixels between 2 edges: take care of correct filter integral between these subpixels: same several pixel(s) !
 * normalize pixel coverages once all scanlines have been processed per pixel line according to the filter scaling factor
 * convert then the pixel coverage (int) to an alpha value (byte) [0..1] ie [0.255] using the maximal precision ie 1/256 uncertainty
-
 
 ## Pixel coverage accuracy:
 Several solutions have been implemented in GPU to compute more accurately the pixel coverage of a primitive (line):
