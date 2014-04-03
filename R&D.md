@@ -12,6 +12,7 @@ Marlin Unsafe uses a single off-heap buffer storing edges (like c-struct) into a
 TODO:
 * Try storing orientation (single bit) into Ymax integer using bit mask / shift operations => 16 bytes only per edge !
 * Edges are left unsorted but active edge list is sorted at each scanline pass. Having an edge ID (int) that simply increments following the polygon edge iteration could help keeping edge continuity and certainly may help sorting / adding / removing edges in the active edge list.
+STATUS: *IN PROGRESS*
 
 ## Improve Bucket and Bucket counts
 These arrays store respectively the first edge index and edge count per subpixel Y value. The edge count uses a bit mask to store both new edge count and a removed flag indicating that at least one edge must be removed.
@@ -34,7 +35,8 @@ In fact, only newly added edges need deeply sort as these are totally unsorted w
 
 TODO:
 * restore sort on orientation as it was done in pisces (bit mask)
-* use bubble sort or quick sort to optimize sort of newly added edges
+* to improve cache locality, copy active edges into a new activeEdges 1D array (small) to maximize the cache coherence (spatial and time locality) and fix edgePtrs to point into the small activeEdges instead of the (sometimes) large complete edges array
+* use quick sort or dual pivot sort to optimize sort of newly added edges
 * skip sort whenever possible ! however, as polygons can have self intersections and even/odd filling rules can happen, it is quite dangerous to avoid sorting AEL at each scanline processing...
 
 ## Scanline processing
@@ -42,6 +44,7 @@ TODO:
 Try using DDA as former pisces implementation instead of floating point operations to update X crossing for each edge and each scanline.
 See https://code.google.com/p/pisces-graphics/ 
 
+As it can lead to increased precision errors and openjdk pisces was modified to use floating point operations instead of DDA, this change is postponed for now.
 
 Quality
 -------
