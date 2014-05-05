@@ -1,6 +1,6 @@
-[Latest MapBench results: JDK 8 ductus vs OpenJDK 8 Pisces vs OpenJDK 8 Marlin 0.3](http://htmlpreview.github.io/?https://github.com/bourgesl/mapbench/blob/master/results/report/compare/compareResults.htm)
+[Latest MapBench results: JDK 8 ductus vs OpenJDK 8 Pisces vs OpenJDK 8 Marlin 0.3](https://bourgesl.github.io/marlin-0.3/compare/compareResults.htm)
 
-[MapBench results for Marlin 0.3 options (CLQ, TL, Tile)](http://htmlpreview.github.io/?https://github.com/bourgesl/mapbench/blob/master/results/report/marlinOptions/compareMarlinOptions.htm)
+[MapBench results for Marlin 0.3 options (CLQ, TL, Tile)](https://bourgesl.github.io/marlin-0.3/marlinOptions/compareMarlinOptions.htm)
 
 
 OpenJDK 8 Pisces vs Marlin 0.3 (CLQ):
@@ -44,4 +44,4 @@ score big:
 <tr><td>4</td><td>80</td><td>386,80%</td><td>386,87%</td><td>1702,14%</td><td>388,32%</td><td>412,97%</td><td>335,93%</td><td>420,85%</td></tr>
 </table>
 
-<img src="https://raw.github.com/bourgesl/mapbench/master/results/report/compare/compareResults_htm_124f6e78.jpg"/>
+<img src="https://bourgesl.github.io/marlin-0.3/compare/compareResults_htm_124f6e78.jpg"/>
