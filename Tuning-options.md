@@ -10,10 +10,13 @@ For example to use CLQ mode (web server) optimized for large image rendering:
 `-Dsun.java2d.renderer.pixelsize=8192`
 `-Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...`
 
-TODO: describe all advanced settings:
+
+Advanced settings:
+==================
+
 `INFO: ===============================================================================`
 `INFO: Marlin software rasterizer           = ENABLED`
-`INFO: Version                              = [marlin-0.4.4]`
+`INFO: Version                              = [marlin-0.x.y]`
 `INFO: sun.java2d.renderer                  = org.marlin.pisces.PiscesRenderingEngine`
 `INFO: sun.java2d.renderer.useThreadLocal   = false`
 `INFO: sun.java2d.renderer.useRef           = soft`
@@ -31,3 +34,9 @@ TODO: describe all advanced settings:
 `INFO: sun.java2d.renderer.logUnsafeMalloc  = false`
 `INFO: ===============================================================================
 `
+
+In short:
+- useRef [hard|soft|weak] controls how renderer contexts are kept in cache: GC clears weak references quite fast, soft only if OOM occurs and hard reference are never cleaned up.
+- subPixel_log2_X/Y ~ subpixel number: 3 means 2^3 ie 8x8 subpixels, 2 means 2^2 ie 4x4 subpixels and 4 means 16x16 (slower)
+- tileSize_log2 ~ tile size: 5 means 2^5 ie 32x32 tiles. You can try increasing it up to 256x256 (8)
+- doStats may help gathering rendering statistics that are logged when the JVM exits (shutdown hook)
