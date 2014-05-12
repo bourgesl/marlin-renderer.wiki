@@ -11,22 +11,23 @@ For example to use CLQ mode (web server) optimized for large image rendering:
 `-Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...`
 
 TODO: describe all advanced settings:
-INFO: ===============================================================================
-INFO: Marlin software rasterizer           = ENABLED
-INFO: Version                              = [marlin-0.4.4]
-INFO: sun.java2d.renderer                  = org.marlin.pisces.PiscesRenderingEngine
-INFO: sun.java2d.renderer.useThreadLocal   = false
-INFO: sun.java2d.renderer.useRef           = soft
-INFO: sun.java2d.renderer.pixelsize        = 2048
-INFO: sun.java2d.renderer.subPixel_log2_X  = 3
-INFO: sun.java2d.renderer.subPixel_log2_Y  = 3
-INFO: sun.java2d.renderer.tileSize_log2    = 5
-INFO: sun.java2d.renderer.useFastMath      = true
-INFO: sun.java2d.renderer.useSimplifier    = false
-INFO: sun.java2d.renderer.doStats          = false
-INFO: sun.java2d.renderer.doMonitors       = false
-INFO: sun.java2d.renderer.doChecks         = false
-INFO: sun.java2d.renderer.useJul           = false
-INFO: sun.java2d.renderer.logCreateContext = false
-INFO: sun.java2d.renderer.logUnsafeMalloc  = false
-INFO: ===============================================================================
+`INFO: ===============================================================================`
+`INFO: Marlin software rasterizer           = ENABLED`
+`INFO: Version                              = [marlin-0.4.4]`
+`INFO: sun.java2d.renderer                  = org.marlin.pisces.PiscesRenderingEngine`
+`INFO: sun.java2d.renderer.useThreadLocal   = false`
+`INFO: sun.java2d.renderer.useRef           = soft`
+`INFO: sun.java2d.renderer.pixelsize        = 2048`
+`INFO: sun.java2d.renderer.subPixel_log2_X  = 3`
+`INFO: sun.java2d.renderer.subPixel_log2_Y  = 3`
+`INFO: sun.java2d.renderer.tileSize_log2    = 5`
+`INFO: sun.java2d.renderer.useFastMath      = true`
+`INFO: sun.java2d.renderer.useSimplifier    = false`
+`INFO: sun.java2d.renderer.doStats          = false`
+`INFO: sun.java2d.renderer.doMonitors       = false`
+`INFO: sun.java2d.renderer.doChecks         = false`
+`INFO: sun.java2d.renderer.useJul           = false`
+`INFO: sun.java2d.renderer.logCreateContext = false`
+`INFO: sun.java2d.renderer.logUnsafeMalloc  = false`
+`INFO: ===============================================================================
+`
