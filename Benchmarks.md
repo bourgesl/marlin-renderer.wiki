@@ -11,6 +11,7 @@ JDK 8 Ductus vs Marlin releases (CLQ):
 =====================================
 
 - default profile (create one image per iteration):
+
 *Ductus vs Marlin 0.5.4*:
 <img src="https://bourgesl.github.io/marlin-0.5.4/default/compareResults_ductus_marlin0.4.x_htm_md76718d.png"/>
 
@@ -19,6 +20,7 @@ JDK 8 Ductus vs Marlin releases (CLQ):
 
 
 - shared profile (create only one image per test):
+
 *Ductus vs Marlin 0.5.4*:
 <img src="https://bourgesl.github.io/marlin-0.5.4/shared/compareResults_shared_ductus_marlin0.4.x_htm_45c64400.png"/>
 
@@ -29,7 +31,7 @@ JDK 8 Ductus vs Marlin releases (CLQ):
 <img src="https://bourgesl.github.io/marlin-0.5.4/shared/compareResults_shared_ductus_marlin0.4.x_htm_12e8e337.png"/>
 
 
-**Marlin 0.5.4 is 17% to 25% faster than marlin 0.3 and is as fast as Oracle ductus !**
+## **Marlin 0.5.4 is 17% to 25% faster than marlin 0.3 and is as fast as Oracle ductus !**
 
 
 OpenJDK 8 Pisces vs Marlin 0.3 (CLQ):
