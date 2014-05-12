@@ -1,4 +1,6 @@
-[Latest MapBench results: JDK 8 ductus vs OpenJDK 8 Pisces vs OpenJDK 8 Marlin 0.3](https://bourgesl.github.io/marlin-0.3/compare/compareResults.htm)
+[Latest MapBench results: JDK 8 ductus vs JDK 8 Marlin 0.3 to 0.5.4 (default profile)](https://bourgesl.github.io/marlin-0.5.4/default/compareResults_ductus_marlin0.4.x.htm)
+[Latest MapBench results: JDK 8 ductus vs JDK 8 Marlin 0.3 to 0.5.4 (shared profile)](https://bourgesl.github.io/marlin-0.5.4/shared/compareResults_shared_ductus_marlin0.4.x.htm)
+[MapBench results: JDK 8 ductus vs OpenJDK 8 Pisces vs OpenJDK 8 Marlin 0.3](https://bourgesl.github.io/marlin-0.3/compare/compareResults.htm)
 
 Marlin-renderer in the news:
 * [GeoServer gains speed and scalability with Marlin-renderer](http://www.geo-solutions.it/blog/developerss-corner-achieving-extreme-geoserver-scalability-with-the-new-marlin-vector-rasterizer/)
