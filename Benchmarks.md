@@ -13,19 +13,19 @@ JDK 8 Ductus vs Marlin releases (CLQ):
 - default profile (create one image per iteration):
 
 *Ductus vs Marlin 0.5.4*:
-<img src="https://bourgesl.github.io/marlin-0.5.4/default/compareResults_ductus_marlin0.4.x_htm_md76718d.png"/>
+<img src="https://bourgesl.github.io/marlin-0.5.4/default/compareResults_ductus_marlin0.4.x_htm_4c71e6dc.png"/>
 
 *Timings vs Marlin release*:
-<img src="https://bourgesl.github.io/marlin-0.5.4/default/compareResults_ductus_marlin0.4.x_htm_m51092bc7.png"/>
+<img src="https://bourgesl.github.io/marlin-0.5.4/default/compareResults_ductus_marlin0.4.x_htm_1ecfd585.png"/>
 
 
 - shared profile (create only one image per test):
 
 *Ductus vs Marlin 0.5.4*:
-<img src="https://bourgesl.github.io/marlin-0.5.4/shared/compareResults_shared_ductus_marlin0.4.x_htm_45c64400.png"/>
+<img src="https://bourgesl.github.io/marlin-0.5.4/shared/compareResults_shared_ductus_marlin0.4.x_htm_m7e5b123b.png"/>
 
 *Timings vs Marlin release*:
-<img src="https://bourgesl.github.io/marlin-0.5.4/shared/compareResults_shared_ductus_marlin0.4.x_htm_m39ba7326.png"/>
+<img src="https://bourgesl.github.io/marlin-0.5.4/shared/compareResults_shared_ductus_marlin0.4.x_htm_438dedd9.png"/>
 
 *Marlin 0.5.4 vs Marlin 0.3*:
 <img src="https://bourgesl.github.io/marlin-0.5.4/shared/compareResults_shared_ductus_marlin0.4.x_htm_12e8e337.png"/>
