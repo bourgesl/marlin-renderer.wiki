@@ -24,7 +24,7 @@ java -Xbootclasspath/a:[path]/marlin-X.Y.jar -Dsun.java2d.renderer=org.marlin.pi
 
 Finally run your java application and you should see following logs (System.out or in log files):
 
-INFO: ==========================================================================
+INFO: ====================
 
 INFO: Marlin software rasterizer = ENABLED
 
@@ -33,6 +33,8 @@ INFO: Version = [marlin-X.Y]
 INFO: sun.java2d.renderer = org.marlin.pisces.PiscesRenderingEngine
 
 ...
+
+INFO: ====================
 
 
 Getting out every last ounce of performance 
