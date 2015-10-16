@@ -1,3 +1,5 @@
+[Latest MapBench results: JDK 8 Marlin 0.7.1 vs 0.7.0 (longer shared profile)](https://bourgesl.github.io/marlin-0.7.1/Marlin-071.htm)
+
 [Latest MapBench results: JDK 8 ductus vs OpenJDK8 pisces vs JDK 8 Marlin 0.5.6 (longer shared profile)](https://bourgesl.github.io/marlin-0.5.6/longer_shared/perf_summary.htm)
 
 [Latest MapBench results: JDK 8 ductus vs JDK 8 Marlin 0.3 to 0.5.4 (default profile)](https://bourgesl.github.io/marlin-0.5.4/default/compareResults_ductus_marlin0.4.x.htm)
