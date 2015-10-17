@@ -1,3 +1,5 @@
+[Latest MapBench results: JDK 8 Marlin 0.7.1 vs 0.7.0 (longer shared profile)](https://bourgesl.github.io/marlin-0.7.1/Marlin-071.htm)
+
 [Latest MapBench results: JDK 8 ductus vs OpenJDK8 pisces vs JDK 8 Marlin 0.5.6 (longer shared profile)](https://bourgesl.github.io/marlin-0.5.6/longer_shared/perf_summary.htm)
 
 [Latest MapBench results: JDK 8 ductus vs JDK 8 Marlin 0.3 to 0.5.4 (default profile)](https://bourgesl.github.io/marlin-0.5.4/default/compareResults_ductus_marlin0.4.x.htm)
@@ -7,6 +9,18 @@
 [Latest MapBench results: JDK 8 ductus vs OpenJDK 8 Pisces vs OpenJDK 8 Marlin 0.3](https://bourgesl.github.io/marlin-0.3/compare/compareResults.htm)
 
 [MapBench results for Marlin 0.3 options (CLQ, TL, Tile)](https://bourgesl.github.io/marlin-0.3/marlinOptions/compareMarlinOptions.htm)
+
+JDK 8 Ductus vs Marlin release 0.7.1 and 0.7.0 (TL):
+====================================================
+
+It uses the shared 1T profile (10s per test + create only one image per test) using MapBench 0.4:
+
+*Performance summary*
+<img src="https://bourgesl.github.io/marlin-0.7.1/marlin-0.7.1_htm_d93b23b0.png"/>
+
+Details:
+[Latest MapBench results: JDK 8 Marlin 0.7.1 vs 0.7.0 (longer shared profile)](https://bourgesl.github.io/marlin-0.7.1/Marlin-071.htm)
+
 
 JDK 8 Ductus vs Pisces vs Marlin release 0.5.6 (TL):
 ====================================================
