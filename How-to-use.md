@@ -22,8 +22,7 @@ How to use (basic)
 
 java -Xbootclasspath/a:[path]/marlin-X.Y.jar -Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...
 
-=If your application is a web server (hundred threads), consider setting also the system property 'sun.java2d.renderer.useThreadLocal' to false=:
--Dsun.java2d.renderer.useThreadLocal=false
+**If your application is a web server (hundred threads), consider setting also the system property 'sun.java2d.renderer.useThreadLocal' to false: see [Tuning-options](./Tuning-options)**
 
 Finally run your java application and you should see following logs (System.out or in log files):
 
