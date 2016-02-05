@@ -9,7 +9,8 @@
 [MapBench results: JDK 8 ductus vs OpenJDK 8 Pisces vs OpenJDK 8 Marlin 0.3](https://bourgesl.github.io/marlin-0.3/compare/compareResults.htm)
 
 Marlin-renderer in the news:
-* [GeoServer gains speed and scalability with Marlin-renderer](http://www.geo-solutions.it/blog/developerss-corner-achieving-extreme-geoserver-scalability-with-the-new-marlin-vector-rasterizer/)
+* 2016.01: FOSDEM 2016 slides: [Marlin renderer, a successful fork and join the OpenJDK 9 project](https://bourgesl.github.io/fosdem-2016/slides/fosdem-2016-Marlin.pdf)
+* 2014.02: blog post: [GeoServer gains speed and scalability with Marlin-renderer](http://www.geo-solutions.it/blog/developerss-corner-achieving-extreme-geoserver-scalability-with-the-new-marlin-vector-rasterizer/)
 
 Look at the wiki pages:
 =======================
