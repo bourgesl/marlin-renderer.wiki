@@ -10,6 +10,20 @@
 
 [MapBench results for Marlin 0.3 options (CLQ, TL, Tile)](https://bourgesl.github.io/marlin-0.3/marlinOptions/compareMarlinOptions.htm)
 
+FOSDEM 2016: Marlin vs Pisces vs Ductus benchmark results:
+==========================================================
+
+See my slides about [Marlin renderer, a successful fork and join the OpenJDK 9 project](https://bourgesl.github.io/fosdem-2016/slides/fosdem-2016-Marlin.pdf)
+
+[Complete benchmark datasets](https://github.com/bourgesl/bourgesl.github.io/tree/master/fosdem-2016/data)
+
+It uses 1T to 4T with the longer shared profile (10s per test + create only one image per test) using MapBench 0.4:
+<img src="https://bourgesl.github.io/fosdem-2016/slides/fosdem-with-marlin.png"/>
+
+*New MapDemo results (4T)*
+<img src="https://bourgesl.github.io/fosdem-2016/slides/fosdem-demo-fps.png"/>
+
+
 JDK 8 Ductus vs Marlin release 0.7.2 vs 0.7.1 and 0.7.0 (TL):
 =============================================================
 
