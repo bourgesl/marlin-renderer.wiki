@@ -2,16 +2,14 @@ Supported Java versions
 =======================
 
 Marlin has been tested so far on:
-- Oracle JDK 1.7 & 1.8
-- OpenJDK 1.7 & 1.8
-- Azul Zulu 1.7 = OpenJDK builds available for windows, linux & MacOS (soon)
+- Oracle JDK 1.6, 1.7 & 1.8
+- OpenJDK 1.6, 1.7 & 1.8
+- Azul Zulu 7.x & 8.x = OpenJDK builds available for windows, linux & MacOS (see http://zulu.org/download/)
 
 Tested OS:
 - Windows 8.1 (32bits / 64bits)
 - Linux 64bits (ubuntu & fedora)
 - MacOS X 10.9 64bits
-
-*It does not to work on JDK 6 (end of life).* 
 
 If you test it on other platforms (e.g. ppc, 32b OS) or other JDK vendors, let us know how it works.
 
