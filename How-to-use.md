@@ -4,7 +4,7 @@ Supported Java versions
 Marlin has been tested so far on:
 - Oracle JDK 1.6, 1.7 & 1.8
 - OpenJDK 1.6, 1.7 & 1.8
-- Azul Zulu 7.x & 8.x = OpenJDK builds available for windows, linux & MacOS (see http://zulu.org/download/)
+- Azul Zulu 7.x & 8.x = OpenJDK builds available for Windows, Linux & MacOS (see http://zulu.org/download/)
 
 Tested OS:
 - Windows 8.1 (32bits / 64bits)
@@ -18,24 +18,18 @@ How to use (basic)
 1. Download a marlin release: marlin-X.Y.jar (RenderingEngine only)
 2. To use marlin, just edit your java command line to add the jar to the bootclasspath (append) and set the system property 'sun.java2d.renderer':
 
-java -Xbootclasspath/a:[path]/marlin-X.Y.jar -Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...
+java -Xbootclasspath/a:[path]/marlin-X.Y.jar -Dsun.java2d.renderer=org.marlin.pisces.MarlinRenderingEngine ...
 
 **If your application is a web server (hundred threads), consider setting also the system property 'sun.java2d.renderer.useThreadLocal' to false: see [Tuning-options](./Tuning-options)**
 
 Finally run your java application and you should see following logs (System.out or in log files):
-
-INFO: ====================
-
-INFO: Marlin software rasterizer = ENABLED
-
-INFO: Version = [marlin-X.Y]
-
-INFO: sun.java2d.renderer = org.marlin.pisces.PiscesRenderingEngine
-
+```
+INFO: ===============================================================================
+INFO: Marlin software rasterizer           = ENABLED
+INFO: Version                              = [marlin-X.Y]
+INFO: sun.java2d.renderer                  = org.marlin.pisces.MarlinRenderingEngine
 ...
-
-INFO: ====================
-
+```
 
 Getting out every last ounce of performance 
 ===========================================
@@ -47,8 +41,7 @@ This can be done by adding the following extra parameter to the Java startup opt
 java -Xbootclasspath/p:[path]/marlin-X.Y.sun-java2d.jar
 
 There is however a catch, according to the Oracle documentation using the "bootclasspath:p" option [violates](http://docs.oracle.com/javase/7/docs/technotes/tools/windows/java.html) the Oracle binary license agreement, as such, the above should be used only for experimental purposes.
-The above applies to the Oracle JDK, at the time of writing it is not clear if it may apply to OpenJDK as well, or not.
-
+The above applies to the Oracle JDK only, as it does not apply to OpenJDK (GPLv2 license).
 
 
 Enjoy!
