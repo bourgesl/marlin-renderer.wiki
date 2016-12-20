@@ -1,6 +1,6 @@
 This page gathers R&D ideas to improve both performance and quality:
 
-last updated: 2015.12.05
+last updated: 2016.12.20
 
 Performance
 -----------
@@ -36,6 +36,8 @@ Refine the subdivision thresholds (quadratic) or adaptive thresholds (cubic) dep
 
 It takes into account the curvature (d2x/y) or the speed of the curve (dx/y) but the algorithm should use positional error instead (in subpixels)
 
+Almost fixed in v0.7.5: new tuning parameters and refined d2x/y norm
+
 
 ## Scanline processing
 
@@ -50,12 +52,14 @@ Quality
 -------
 
 ## NaN / Overflow handling
-Handle properly (and test) NaN and coordinate overflows to avoid any rendering artefacts
+Handle properly (and test) NaN and coordinate overflows to avoid any rendering artefacts: done in v0.7.3
 
 
 ## Higher precision maths:
 Use double instead of float in the early stages of the pipeline (Normalizer, Dasher, Stroker, Transformer) to reduce the round-off errors and get better subpixel coordinates notably with affine transforms (rotation ...)
 It may be a bit slower but not that much on 64bits platforms.
+
+Implemented as the Double pipeline (use the DMarlinRenderingEngine instead) ~ same performance on intel cpu
 
 
 ## Gamma correction
