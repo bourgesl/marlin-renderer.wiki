@@ -5,10 +5,10 @@ Here are the Marlin tuning options using following system properties:
 FYI, the typical size per RenderingContext is 512K (pixelsize=2048) and 1Mb for pixelsize=4096 ...
 
 For example to use CLQ mode (web server) optimized for large image rendering:
-`java -Xbootclasspath/a:[path]/marlin-0.3.jar`
+`java -Xbootclasspath/a:[path]/marlin-x.y.jar`
 `-Dsun.java2d.renderer.useThreadLocal=false`
 `-Dsun.java2d.renderer.pixelsize=8192`
-`-Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine ...`
+`-Dsun.java2d.renderer=org.marlin.pisces.MarlinRenderingEngine ...`
 
 
 Advanced settings:
@@ -17,7 +17,7 @@ Advanced settings:
 `INFO: ===============================================================================`
 `INFO: Marlin software rasterizer           = ENABLED`
 `INFO: Version                              = [marlin-0.x.y]`
-`INFO: sun.java2d.renderer                  = org.marlin.pisces.PiscesRenderingEngine`
+`INFO: sun.java2d.renderer                  = org.marlin.pisces.MarlinRenderingEngine`
 `INFO: sun.java2d.renderer.useThreadLocal   = false`
 `INFO: sun.java2d.renderer.useRef           = soft`
 `INFO: sun.java2d.renderer.pixelsize        = 2048`
