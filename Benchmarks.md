@@ -1,3 +1,6 @@
+[Latest Geoserver benchmarks: Geoserver 2.12 + Marlin 0.8.2]
+(https://gmf-test.sig.cloud.camptocamp.net/ms_perfs/)
+
 [Latest MapBench results: JDK 8 Marlin 0.7.2 vs 0.7.1 vs 0.7.0 (longer shared profile)](https://bourgesl.github.io/marlin-0.7.1/marlin-072.htm)
 
 [Latest MapBench results: JDK 8 ductus vs OpenJDK8 pisces vs JDK 8 Marlin 0.5.6 (longer shared profile)](https://bourgesl.github.io/marlin-0.5.6/longer_shared/perf_summary.htm)
