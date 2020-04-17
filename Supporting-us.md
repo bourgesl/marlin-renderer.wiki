@@ -6,11 +6,14 @@ If you appreciate the Marlin renderer, please support my FOSS effors (made durin
     * https://www.patreon.com/user?u=9339017
 
 Current Sponsors:
-- Azul
-- JetBrains
+- Azul: https://www.azul.com/
+- JetBrains: https://www.jetbrains.com/
+- Bell soft: https://bell-sw.com/
 - Individuals (FileBot, 
 Manuel Timita,
 Sergey Grinev)
+
+Thank you All !
 
 Cheers & Enjoy Marlin,
 
