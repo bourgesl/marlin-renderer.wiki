@@ -8,7 +8,7 @@ If you appreciate the Marlin renderer, please support my FOSS effors (made durin
 Current Sponsors:
 - Azul: https://www.azul.com/
 - JetBrains: https://www.jetbrains.com/
-- Bell soft: https://bell-sw.com/
+- BellSoft: https://bell-sw.com/
 - Individuals (FileBot, 
 Manuel Timita,
 Sergey Grinev)
