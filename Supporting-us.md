@@ -6,9 +6,9 @@ If you appreciate the Marlin renderer, please support my FOSS effors (made durin
     * https://www.patreon.com/user?u=9339017
 
 Current Sponsors:
-- Azul: https://www.azul.com/
-- JetBrains: https://www.jetbrains.com/
-- BellSoft: https://bell-sw.com/
+- Azul systems (zulu JDK provider GPLv2): https://www.azul.com/
+- JetBrains (intelliJ IDEA, JB openjdk builds): https://www.jetbrains.com/
+- BellSoft (Liberica JDK provider GPL v2): https://bell-sw.com/
 - Individuals (FileBot, 
 Manuel Timita,
 Sergey Grinev)
