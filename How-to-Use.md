@@ -31,7 +31,7 @@ java -Xbootclasspath/p:${PATH_TO_MARLIN}/marlin-X.Y.Z-Unsafe.jar \
 
 ```
 java -Xbootclasspath/a:${PATH_TO_MARLIN}/marlin-X.Y.Z-Unsafe.jar \
-     -Dsun.java2d.renderer=sun.java2d.marlin.DMarlinRenderingEngine \
+     -Dsun.java2d.renderer=org.marlin.pisces.DMarlinRenderingEngine \
      ...
 ```
 
