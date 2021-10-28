@@ -16,33 +16,28 @@ If you test it on other platforms (e.g., PowerPC, 32-bit OS's, etc.) or other JD
 # How to Use (basic)
 
 ### JDK 8 (0.9.4.5+)
-
 1. Download the Marlin release: marlin-X.Y.Z-Unsafe.jar (RenderingEngine only)
 2. Edit your `java` command line to add the Marlin JAR to the bootstrap classpath (prepend to override sun.java2d.marlin package) and set the system property `sun.java2d.renderer`:
 
 ```
 java -Xbootclasspath/p:${PATH_TO_MARLIN}/marlin-X.Y.Z-Unsafe.jar \
-     -Dsun.java2d.renderer=org.marlin.pisces.MarlinRenderingEngine \
+     -Dsun.java2d.renderer=sun.java2d.marlin.DMarlinRenderingEngine \
      ...
 ```
 
 ### JDK 6 ~ 8 (before 0.9.4.5)
-
 1. Download the Marlin release: marlin-X.Y.Z-Unsafe.jar (RenderingEngine only)
 2. Edit your `java` command line to add the Marlin JAR to the bootstrap classpath (append) and set the system property `sun.java2d.renderer`:
 
 ```
 java -Xbootclasspath/a:${PATH_TO_MARLIN}/marlin-X.Y.Z-Unsafe.jar \
-     -Dsun.java2d.renderer=org.marlin.pisces.MarlinRenderingEngine \
+     -Dsun.java2d.renderer=sun.java2d.marlin.DMarlinRenderingEngine \
      ...
 ```
 
 ### JDK 11+
-
 1. Download the Marlin release for JDK 11+: marlin-X.Y.Z-Unsafe-OpenJDK11.jar (RenderingEngine only)
-
 2. Edit your `java` command line to patch the `java.desktop` module with the Marlin JAR:
-
 ```
 java --patch-module java.desktop=${PATH_TO_MARLIN}/marlin-X.Y.Z-Unsafe-OpenJDK11.jar \
      ...
