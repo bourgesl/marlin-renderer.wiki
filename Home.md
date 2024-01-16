@@ -20,6 +20,3 @@ Look at the wiki pages:
 [How to build](./How-to-build)
 
 [Supporting us](./Supporting-us)
-
-
-======
